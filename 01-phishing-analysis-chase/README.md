@@ -1,4 +1,4 @@
-# Case 01: Chase Phishing Triage (`sample1.eml`)
+
 
 # Case 01: Chase Phishing Email (`sample1.eml`)
 
